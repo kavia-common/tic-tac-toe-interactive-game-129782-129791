@@ -1,0 +1,4 @@
+{
+    "command": "npm run dev -- -p <port> -H <host>",
+    "working_directory": "/home/kavia/workspace/code-generation/tic-tac-toe-interactive-game-129782-129791/tic_tac_toe_frontend"
+}
